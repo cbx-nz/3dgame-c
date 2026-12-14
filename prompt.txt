@@ -1,0 +1,21 @@
+Build a 3D game in pure C (C11/C99) with zero third-party libraries (only standard C headers and OS-native window/pixel/audio APIs—e.g., Win32/GDI + `winmm` on Windows, or X11/POSIX + ALSA/OSS/Pulse/CoreAudio on Linux/macOS; include a clean build script/Makefile). Keep total code + data/config/map/save files strictly under 3,000 lines total. Write compact, high-density C (minimize blank lines, avoid verbose boilerplate, keep functions tight and clear).
+
+Core Requirements:
+1. Software 3D Renderer:
+   - Custom 3D math (vec3, mat4, camera yaw/pitch, frustum/near-plane clipping), software rasterizer into a pixel framebuffer, Z-buffer, flat/Lambertian shading, simple textured/patterned walls/floors, and basic HUD/text rendering.
+   - First-person movement, collision against map geometry, and interactive objectives/triggers.
+
+2. In-Depth Story & Progression:
+   - Create an atmospheric, mystery/sci-fi or survival-investigation story with multi-stage progression, environmental clues/logs, NPC/terminal dialogue or story beats, and multiple endings or clear narrative resolution.
+   - Support save/load via a lightweight text/binary save file (storing current level/chapter, player state, story flags/clues found, and stats).
+
+3. Music & Sound (Non-Coding / Data / Synth):
+   - Include dynamic background music and basic SFX (footsteps, interactions, alerts) generated cleanly in code (procedural PCM/MIDI-style sequencer) or loaded from small generated/text pattern/WAV files so there are zero external audio library dependencies.
+
+4. Map & Data Files:
+   - Store levels/maps and story/dialogue/music pattern data in compact external files (e.g., `.map`, `.txt`, `.dat`) parsed at runtime, plus a build script (`Makefile` or `.bat`/`.sh`) and brief `README.md`.
+
+Constraints & Style:
+- Total lines across ALL files in the project must be <= 3,000 lines.
+- Dense formatting: single blank line only between major sections/functions where helpful; compact struct/loop/math layouts without sacrificing readability or memory safety.
+- No external dependencies (no SDL, GLFW, raylib, OpenGL, Vulkan, JSON/audio libraries). Ensure clean compilation with `-Wall -Wextra` (or standard flags) and provide exact build & run commands.

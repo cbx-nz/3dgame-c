@@ -1,0 +1,10 @@
+TITLE|NIGHT SIGNAL
+INTRO|The station has been dark for eleven years. Something is still answering the beacon.
+RELAY|The relay is warm. Its last transmission repeats your name in a voice you almost recognize.
+RELAY2|You reroute the emergency circuit. A second signal emerges beneath the static: a distress call, timestamped tomorrow.
+LOG|Crew log, Dr. Vale: We found the signal in the ice before we built the station. It knows what we are going to do.
+LOG2|A final line is scratched into the recording: "If it calls back, don't send the rescue ship."
+LOCKED|The console needs the relay and the crew log. The signal is getting louder.
+FINAL|The transmitter waits. The return channel is open.
+END1|You destroy the transmitter. The signal stops. At dawn, a rescue ship finds one survivor and no explanation.
+END2|You answer the signal. Your own voice replies from eleven years in the past. The station lights come on, one by one.
